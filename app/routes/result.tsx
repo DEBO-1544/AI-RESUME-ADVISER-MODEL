@@ -64,7 +64,7 @@ export default function Result() {
            </nav>
                  
             <div className="flex flex-row w-full max-lg:flex-col-reverse">
-                <section className="feedback-section bg-[url('/images/bg-small.svg') bg-cover h-[100vh] sticky top-0 items-center justify-center">
+                <section className="feedback-section bg-[url('/public/images/bg-small.svg') bg-cover h-[100vh] sticky top-0 items-center justify-center">
                     {image && pdf && (
                         <div className="animate-in fade-in duration-1000 gradient-border max-sm:m-0 h-[90%] max-wxl:h-fit w-fit">
                             <a href={pdf} target="_blank" rel="noopener noreferrer">
@@ -88,7 +88,7 @@ export default function Result() {
                         </div>
                     ) : (
                         <div className="flex items-center">
-                        <img src="/app/assets/resume-scan-2.gif" alt="finderlogo" className="w-full" />
+                        <img src="/public/images/resume-scan-2.gif" alt="finderlogo" className="w-full" />
                         </div>
                     )}
                 </section>

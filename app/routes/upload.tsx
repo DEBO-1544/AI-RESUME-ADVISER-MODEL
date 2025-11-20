@@ -89,7 +89,7 @@ if (!feedback) return setStatusText('Error: Failed to analyze resume');
                     {isProcessing ? (
                         <>
                             <h2>{statusText}</h2>
-                            <img src="public/public/images/resume-scan.gif" className="w-full" />
+                            <img src="/public/images/resume-scan.gif" className="w-full" />
                         </>
                     ) : (
                         <h2>Drop your resume for an ATS score and improvement tips</h2>
